@@ -1,13 +1,13 @@
 {
- "key": "24a59683",
+ "key": "9e49da20",
  "stars": 1,
- "contributions": 22,
+ "contributions": 24,
  "repos": 5,
  "followers": 2,
  "languages": [
   [
    "C",
-   11904193
+   12148884
   ],
   [
    "Rust",
@@ -15,11 +15,11 @@
   ],
   [
    "Python",
-   52272
+   81067
   ],
   [
    "Assembly",
-   44364
+   45248
   ],
   [
    "HTML",
@@ -30,8 +30,8 @@
    9416
   ],
   [
-   "JavaScript",
-   6238
+   "Linker Script",
+   6398
   ]
  ],
  "days": [
@@ -121,7 +121,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 2,
     "day": 1,
     "today": true
    },
@@ -132,7 +132,7 @@
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 2,
   "longest": 4
  },
  "pins": [],
