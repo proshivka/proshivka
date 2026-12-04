@@ -1,5 +1,5 @@
 {
- "key": "5e91d9c",
+ "key": "a94ebc3d",
  "stars": 1,
  "contributions": 25,
  "repos": 5,
@@ -7,7 +7,7 @@
  "languages": [
   [
    "C",
-   12301274
+   12483097
   ],
   [
    "Rust",
@@ -15,7 +15,7 @@
   ],
   [
    "Python",
-   81067
+   81720
   ],
   [
    "Assembly",
@@ -133,9 +133,13 @@
    {
     "c": 1,
     "day": 3,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 4,
     "today": true
    },
-   null,
    null
   ]
  ],
