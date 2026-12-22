@@ -1,9 +1,9 @@
 {
- "key": "798df50f",
- "stars": 2,
+ "key": "315774ce",
+ "stars": 3,
  "contributions": 27,
  "repos": 5,
- "followers": 3,
+ "followers": 4,
  "languages": [
   [
    "C",
@@ -151,7 +151,7 @@
    "url": "https://github.com/proshivka/proshivkaos-reborn",
    "text": "proshivkaOS — Reborn. The bare-metal OS rises again. Pure C & ASM, zero dependencies, x86 + ARM64 smartphones.",
    "fork": false,
-   "stars": 0,
+   "stars": 1,
    "language": "C",
    "topics": []
   },
